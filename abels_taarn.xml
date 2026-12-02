@@ -7,6 +7,15 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Tryna på isen?</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_35536ef3db95264811c5aa59c02308eb</link>
+      <description>Fysikere vet nå på atomnivå hvorfor. Dessuten, en romsonde har nådd Merkur, men månen vår er full av søppel</description>
+      <image>https://gfx.nrk.no/zYlQXPAtADQAoLIqmpadAgsP2ybP_MH45mxLSXqYQ-tw.jpg</image>
+      <guid>35536ef3db95264811c5aa59c02308eb</guid>
+      <pubDate>Wed, 02 Dec 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/adfaee91-56b4-4d41-97d5-df75fdbf9080_547eca94-966d-40e3-ae8a-3dbc3e94d34e_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Hjernen lurer deg syk</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_1954559810444873287cb2e5ed720caf</link>
       <description>Du er ikke alltid smitta. Dessuten, Riemann enkelt forklart. Og deepfake betyr deep shit</description>
@@ -186,15 +195,6 @@ Går du rundt og lurer på merkelige saker? Få svar fra Abels Tårns eksperter!
       <guid>ad971f73d84e99b0089bdb6ca5520a06</guid>
       <pubDate>Fri, 23 Oct 2026 04:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/f20f9cec-f0d8-4a7e-9e9c-a33e209acdd2_31845ad1-3286-4ec0-8213-58921bc9b0a6_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Vasker du hjemmet ditt feil?</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_853a9cbc8d33a917d8f3892eb15a8f7d</link>
-      <description>Det lukter friskt men er egentlig helsefarlig. Dessuten, atomkjerneuret er snart her, og minilunger kan brukes i neste pandemi</description>
-      <image>https://gfx.nrk.no/zYlQXPAtADQAoLIqmpadAgsP2ybP_MH45mxLSXqYQ-tw.jpg</image>
-      <guid>853a9cbc8d33a917d8f3892eb15a8f7d</guid>
-      <pubDate>Wed, 21 Oct 2026 04:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/1a4fb855-4dec-4b1f-8fb8-554dec5b1f10_1_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
