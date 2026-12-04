@@ -7,6 +7,16 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Kan man drikke for mye vann?</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_ab5d4183c1e431effe9571e36dc13269</link>
+      <description>Hvor mye kan for mye være? 
+Stusser du på alle mulige slags merkelige ting og tang? Få svar fra Abels Tårns allvitende ekspertise!</description>
+      <image>https://gfx.nrk.no/li9OUI2AbhkOGkN7bQ4XtwBTrJWLwTIE-51Kf9rwILZQ.jpg</image>
+      <guid>ab5d4183c1e431effe9571e36dc13269</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/aa937dfe-746f-4751-a73a-7667060f0ba9_c7396237-21e5-48dd-af98-c01d83b502c2_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Tryna på isen?</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_35536ef3db95264811c5aa59c02308eb</link>
       <description>Fysikere vet nå på atomnivå hvorfor. Dessuten, en romsonde har nådd Merkur, men månen vår er full av søppel</description>
@@ -185,16 +195,6 @@ Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns al
       <guid>1220de400e8b0df7c89c9d48dcc85c04</guid>
       <pubDate>Mon, 26 Oct 2026 05:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/346c8706-573c-4c3c-8c2f-f231cb6d69ef_b4677b60-bdc2-4c7a-a7d4-9999aacb0800_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Hvor kjipe virus kan KI lage?</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_ad971f73d84e99b0089bdb6ca5520a06</link>
-      <description>Ønsket om å ødelegge kan være et tegn på intelligens.
-Går du rundt og lurer på merkelige saker? Få svar fra Abels Tårns eksperter!</description>
-      <image>https://gfx.nrk.no/e0eYtU3Q2p3_A72oVKs_GAnIu8GaI9a1r9F7o93jqaXw.jpg</image>
-      <guid>ad971f73d84e99b0089bdb6ca5520a06</guid>
-      <pubDate>Fri, 23 Oct 2026 04:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/f20f9cec-f0d8-4a7e-9e9c-a33e209acdd2_31845ad1-3286-4ec0-8213-58921bc9b0a6_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
