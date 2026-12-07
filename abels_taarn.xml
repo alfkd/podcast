@@ -7,6 +7,16 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Unge har mindre sex</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_03b0c42f3a834e421337416b16402cea</link>
+      <description>Ingen vet hvorfor. Dessuten, hjerneskade gjør at noen ser katteøyne på folk. Og ny tannbørste dreper plakk med strøm 
+</description>
+      <image>https://gfx.nrk.no/RJ_eQo1kx7O0tACCna9q_gydT516h8AVFuLDciYbnL-w.jpg</image>
+      <guid>03b0c42f3a834e421337416b16402cea</guid>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/909139a8-199b-4055-bd87-eaf29960ba2a_8014a38c-992a-440c-8b34-7448495201e6_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Er nettbanken din i fare?</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_05c7fa66c39f8961ad09406f5f28be21</link>
       <description>KI har løst mattegåten om kryptering. Dessuten, overbeskytta barn kan bli syke. Og enhjørninghorn finnes </description>
@@ -184,16 +194,6 @@ Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns al
       <guid>5346b5831859d077d5bde84372ad9ceb</guid>
       <pubDate>Fri, 30 Oct 2026 05:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/8ae40133-a647-48f3-9831-ce0e73afa645_8711e0ea-bfa4-4a2e-ac98-20973c8902c6_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Finnes egentlig tyngdekraften?</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_c99b82abfddb379d291aa8bce462f92d</link>
-      <description>Forskere støtter heller Einsteins teori. Dessuten, leggen din reparerer hjernen. Og rar forskjell funnet mellom mennesker og aper
-</description>
-      <image>https://gfx.nrk.no/RJ_eQo1kx7O0tACCna9q_gydT516h8AVFuLDciYbnL-w.jpg</image>
-      <guid>c99b82abfddb379d291aa8bce462f92d</guid>
-      <pubDate>Wed, 28 Oct 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/f962e351-8e5b-41b5-8d4b-194e8807ce39_7e10f97e-ef06-43e2-849e-7e6aa257d8ca_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
