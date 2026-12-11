@@ -7,6 +7,16 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Kan du tenke deg frisk?</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_b0a0d0f53779ecbe689c12bba8f452fa</link>
+      <description>Tenk at vi må til Gjøvik for å finne tankens fulle potensiale!
+Lurer du på rare saker og ting? Finn svar hos Tårnets ekspertpanel.</description>
+      <image>https://gfx.nrk.no/vc_8CBdxiewfSxCviWNleA-gpsHnjpy6mBVd0-DQfFeA.jpg</image>
+      <guid>b0a0d0f53779ecbe689c12bba8f452fa</guid>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0462f102-1cbd-473b-8181-0c07f7a5b22d_005a86a9-ea83-4efb-82fc-5e0527787269_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Unge har mindre sex</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_03b0c42f3a834e421337416b16402cea</link>
       <description>Ingen vet hvorfor. Dessuten, hjerneskade gjør at noen ser katteøyne på folk. Og ny tannbørste dreper plakk med strøm 
@@ -184,16 +194,6 @@ Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns al
       <guid>9f86f41b273a0d889d9f72bd77f9d94d</guid>
       <pubDate>Fri, 30 Oct 2026 21:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/09d157df-3c80-4d3f-b2a7-0dc450673338_b42e8854-3450-4ada-b782-88ccfe2f4197_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Døden spesial</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_5346b5831859d077d5bde84372ad9ceb</link>
-      <description>Hva skjer egentlig når vi dør?
-Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns allvitende ekspertpanel!</description>
-      <image>https://gfx.nrk.no/lwnNAaCr4GnxyUWm9iqb2wrwTfaOczlCVElCnaM0i5Zw.jpg</image>
-      <guid>5346b5831859d077d5bde84372ad9ceb</guid>
-      <pubDate>Fri, 30 Oct 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/8ae40133-a647-48f3-9831-ce0e73afa645_8711e0ea-bfa4-4a2e-ac98-20973c8902c6_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
