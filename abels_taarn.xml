@@ -7,6 +7,15 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Stoler du på roboter?</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_25a516e64c26b219958a2f6564021eeb</link>
+      <description>Ja skremmende mye, i følge ny forskning. Dessuten, urinlukt kan redde deg. Og vi vet nå hva forskere oftest spør KI om</description>
+      <image>https://gfx.nrk.no/zYlQXPAtADQAoLIqmpadAgsP2ybP_MH45mxLSXqYQ-tw.jpg</image>
+      <guid>25a516e64c26b219958a2f6564021eeb</guid>
+      <pubDate>Mon, 14 Dec 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/45a38732-7fb1-4390-8628-3bee02604040_f2620135-f2e1-4108-88af-2c13475322f9_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Kan du tenke deg frisk?</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_b0a0d0f53779ecbe689c12bba8f452fa</link>
       <description>Tenk at vi må til Gjøvik for å finne tankens fulle potensiale!
@@ -185,15 +194,6 @@ Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns al
       <guid>9528ea773ff2487f8ab9e4430078cbba</guid>
       <pubDate>Sat, 31 Oct 2026 05:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/e6514a40-be92-46af-8648-9feac7afdaa6_b5fd9c0b-6bdc-4084-8299-f20670480060_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Vampyrgrav funnet i Polen</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_9f86f41b273a0d889d9f72bd77f9d94d</link>
-      <description>Død kvinne stoppes fra å gå igjen. Dessuten, liv under polarisen overrasker. Og har du egentlig kontroll på insulaen din?  </description>
-      <image>https://gfx.nrk.no/zYlQXPAtADQAoLIqmpadAgsP2ybP_MH45mxLSXqYQ-tw.jpg</image>
-      <guid>9f86f41b273a0d889d9f72bd77f9d94d</guid>
-      <pubDate>Fri, 30 Oct 2026 21:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/09d157df-3c80-4d3f-b2a7-0dc450673338_b42e8854-3450-4ada-b782-88ccfe2f4197_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
