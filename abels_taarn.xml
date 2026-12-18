@@ -7,6 +7,15 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Appendix 8 - Riemanns geometri</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_204a4a2d60e4f3b5a255826b1fb45af4</link>
+      <description>Matematikken Einstein trengte for å komme i mål. En fullstendig fryktløs idé fra en fryktelig redd mann. En idé som endra alt.</description>
+      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
+      <guid>204a4a2d60e4f3b5a255826b1fb45af4</guid>
+      <pubDate>Fri, 18 Dec 2026 08:14:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/2960faa6-3790-4e90-80f8-aea9cebbb682_79624370-f79b-4f58-aa57-9bb4d6df5116_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Berlin. Krig, brudd og geometri (8:12)</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_5e72752cb9085fd41b47cbcf21705acf</link>
       <description>Einstein flytter til Berlin med Mileva, men ekteskapet tar slutt. Mens krigen bryter ut, jobber han intenst mot en generell teori.</description>
@@ -179,15 +188,6 @@ Lurer du på rare saker og ting? Finn svar hos Tårnets ekspertpanel.</descripti
       <guid>03b0c42f3a834e421337416b16402cea</guid>
       <pubDate>Mon, 07 Dec 2026 05:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/909139a8-199b-4055-bd87-eaf29960ba2a_8014a38c-992a-440c-8b34-7448495201e6_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Er nettbanken din i fare?</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_05c7fa66c39f8961ad09406f5f28be21</link>
-      <description>KI har løst mattegåten om kryptering. Dessuten, overbeskytta barn kan bli syke. Og enhjørninghorn finnes </description>
-      <image>https://gfx.nrk.no/0HEss_k1x_c4tFIGplhdQA-qRmj9Bqa9tkaQyxEg0Rpg.jpg</image>
-      <guid>05c7fa66c39f8961ad09406f5f28be21</guid>
-      <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/2660b16e-1daf-4b8c-967a-e5614cc18733_f5ccd60b-fd5b-4562-b807-02467c0ff8ba_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
