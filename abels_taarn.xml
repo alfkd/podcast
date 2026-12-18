@@ -7,6 +7,15 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Berlin. Krig, brudd og geometri (8:12)</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_5e72752cb9085fd41b47cbcf21705acf</link>
+      <description>Einstein flytter til Berlin med Mileva, men ekteskapet tar slutt. Mens krigen bryter ut, jobber han intenst mot en generell teori.</description>
+      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
+      <guid>5e72752cb9085fd41b47cbcf21705acf</guid>
+      <pubDate>Fri, 18 Dec 2026 08:13:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/40d4ccda-8136-4787-b63a-6af836f35cc5_79ae4cd8-1442-4781-a61d-4bf7b9eedb0c_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Einsteins lykkeligste tanke (7:12)</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_b36f49626f3d01f072031849c15a1d9f</link>
       <description>Hvordan føles det å falle gjennom jorda? Om kimen til generell relativitet, gryende berømmelse og forbudt romanse.</description>
@@ -179,16 +188,6 @@ Lurer du på rare saker og ting? Finn svar hos Tårnets ekspertpanel.</descripti
       <guid>05c7fa66c39f8961ad09406f5f28be21</guid>
       <pubDate>Sat, 05 Dec 2026 05:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/2660b16e-1daf-4b8c-967a-e5614cc18733_f5ccd60b-fd5b-4562-b807-02467c0ff8ba_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Kan man drikke for mye vann?</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_ab5d4183c1e431effe9571e36dc13269</link>
-      <description>Hvor mye kan for mye være? 
-Stusser du på alle mulige slags merkelige ting og tang? Få svar fra Abels Tårns allvitende ekspertise!</description>
-      <image>https://gfx.nrk.no/li9OUI2AbhkOGkN7bQ4XtwBTrJWLwTIE-51Kf9rwILZQ.jpg</image>
-      <guid>ab5d4183c1e431effe9571e36dc13269</guid>
-      <pubDate>Fri, 04 Dec 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/aa937dfe-746f-4751-a73a-7667060f0ba9_c7396237-21e5-48dd-af98-c01d83b502c2_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
