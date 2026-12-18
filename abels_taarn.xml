@@ -7,6 +7,24 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Atombomben og E=mc2</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_4d942588cf0f0b53569a07e0a9e391fe</link>
+      <description>Om verdens mest berømte ligning. Er Einstein ansvarlig for atombomben?</description>
+      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
+      <guid>4d942588cf0f0b53569a07e0a9e391fe</guid>
+      <pubDate>Fri, 18 Dec 2026 08:10:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/9c16f89b-43fc-4945-a373-038a73d70bac_9f7cb95a-c73f-4edf-87fa-1d18be4cbb5e_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Appendix, episode 5 - En reise til universets ende</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_a9c4361e7c452b51f1b78693329d658e</link>
+      <description>Hva 1905-artikkelen egentlig sa. Om romtiden, og om reiser i 99.99% av lyshastigheten. </description>
+      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
+      <guid>a9c4361e7c452b51f1b78693329d658e</guid>
+      <pubDate>Fri, 18 Dec 2026 08:09:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/66d5c6d4-ec70-422c-b597-7b7facf1f9ac_12ec6d60-39e0-4e5f-837a-2399df57c29b_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Spesiell relativitetsteori (5:12)</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_2bf6c0fa4dd0a858174189bd3c27dea9</link>
       <description>Om hvordan Einstein kom fram til relativitetsteorien, om samtidighet og om klokker som sakkes og lengder som trekkes sammen.</description>
@@ -171,26 +189,6 @@ Stusser du på alle mulige slags merkelige ting og tang? Få svar fra Abels Tår
       <guid>1954559810444873287cb2e5ed720caf</guid>
       <pubDate>Mon, 30 Nov 2026 05:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Kan vin lukte kun drue?</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_fd2cb580b986e1eca6d9f3a03081ab91</link>
-      <description>Artig at drue er et anagram for edru, da...
-Lurer du på de merkeligste ting og tang? Få svar fra Abels Tårns allvitende eksperter!</description>
-      <image>https://gfx.nrk.no/uneHqksQfTHctdIOj-JkbQykYaQIVjCWRvm5aN6Cgd9A.jpg</image>
-      <guid>fd2cb580b986e1eca6d9f3a03081ab91</guid>
-      <pubDate>Fri, 27 Nov 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/1e29cc05-9628-4d75-9fbd-1726fd455975_54c8ea58-c43c-496c-b70a-8045165490a4_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Billig strøm til deg</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_e2353b154f644ba5326c60a0760b4f9e</link>
-      <description>Tidevann er energikilden. Dessuten, Alzheimer delvis kurert hos mus. Og derfor fenger GTA-vold 
-</description>
-      <image>https://gfx.nrk.no/RJ_eQo1kx7O0tACCna9q_gydT516h8AVFuLDciYbnL-w.jpg</image>
-      <guid>e2353b154f644ba5326c60a0760b4f9e</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/c6bce591-ab54-4f19-b720-eb544a281b7f_57010c1c-17a7-4453-a7a7-ea125927f8e8_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
