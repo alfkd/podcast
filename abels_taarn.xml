@@ -7,6 +7,16 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Jul på jul på Tøyen</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_e6b98fd223a6b0d6df088d542f35ca7c</link>
+      <description>Bli med på ekte julemirakler når Tårnet feirer jul på TO ulike steder på Tøyen!
+Riktig god jul til alle våre lyttere og deltakere!</description>
+      <image>https://gfx.nrk.no/p6I07ZTPN5eX3KUOQaPz4wc-ZXWgjgsQF1c6GojLDPWw.jpg</image>
+      <guid>e6b98fd223a6b0d6df088d542f35ca7c</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/6e1cb294-6f95-41c2-8503-448aea776a8c_fce83aa5-7e24-42d7-8bad-74bdca74ad09_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Rudolfs bløff er avslørt</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_5f86f047ebeb72c2b63727b92b98d5fe</link>
       <description>Reinsdyret er ikke den du tror. Multiversteori kan løse nissens problem. Og enkel fysikk gir solide pepperkakehus </description>
@@ -185,15 +195,6 @@ Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns al
       <guid>e4215245cb1a31af145f9125dc97ce2a</guid>
       <pubDate>Mon, 09 Nov 2026 05:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0258e404-5a58-424c-861d-fc0cbf6f0905_f9cc13c5-cce9-4f42-8577-ae7106c15fc3_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Kan straffespark drepe?</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_c6984f12b3c36cf04ba258d9922ac562</link>
-      <description>Det vil i så fall gi uttrykket "dødball" en helt ny betydning.</description>
-      <image>https://gfx.nrk.no/8-NOPotXcR8AgQ14crjr6wOhvIeq0-NNsK1wTZzVa00w.jpg</image>
-      <guid>c6984f12b3c36cf04ba258d9922ac562</guid>
-      <pubDate>Fri, 06 Nov 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/15830a5b-73d1-416c-a9c8-153f4fd5e3fa_59e8d176-8019-4da2-abb6-af6354733e8c_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
