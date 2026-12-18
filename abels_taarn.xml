@@ -7,6 +7,24 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Einsteins lykkeligste tanke (7:12)</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_b36f49626f3d01f072031849c15a1d9f</link>
+      <description>Hvordan føles det å falle gjennom jorda? Om kimen til generell relativitet, gryende berømmelse og forbudt romanse.</description>
+      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
+      <guid>b36f49626f3d01f072031849c15a1d9f</guid>
+      <pubDate>Fri, 18 Dec 2026 08:12:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/3b05caa3-8cf7-4313-89aa-7491c9547b83_68f1511f-e0a7-48cf-a0fc-8e94b899dec6_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Appendix 6 -  Inn i materien</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_e2c5b848d6c9f8508d8bc9669d623829</link>
+      <description>Hva betyr det egentlig at masse = energi? Og hvordan kom Einstein fram til det? </description>
+      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
+      <guid>e2c5b848d6c9f8508d8bc9669d623829</guid>
+      <pubDate>Fri, 18 Dec 2026 08:11:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/fe086f49-2a06-4acb-9b05-7df604d4c825_c5c62878-d489-4c9a-909e-f935b5499935_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Atombomben og E=mc2 (6:12)</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_4d942588cf0f0b53569a07e0a9e391fe</link>
       <description>Om verdens mest berømte ligning. Er Einstein ansvarlig for atombomben?</description>
@@ -171,24 +189,6 @@ Stusser du på alle mulige slags merkelige ting og tang? Få svar fra Abels Tår
       <guid>ab5d4183c1e431effe9571e36dc13269</guid>
       <pubDate>Fri, 04 Dec 2026 05:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/aa937dfe-746f-4751-a73a-7667060f0ba9_c7396237-21e5-48dd-af98-c01d83b502c2_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Tryna på isen?</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_35536ef3db95264811c5aa59c02308eb</link>
-      <description>Fysikere vet nå på atomnivå hvorfor. Dessuten, en romsonde har nådd Merkur, men månen vår er full av søppel</description>
-      <image>https://gfx.nrk.no/zYlQXPAtADQAoLIqmpadAgsP2ybP_MH45mxLSXqYQ-tw.jpg</image>
-      <guid>35536ef3db95264811c5aa59c02308eb</guid>
-      <pubDate>Wed, 02 Dec 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/adfaee91-56b4-4d41-97d5-df75fdbf9080_547eca94-966d-40e3-ae8a-3dbc3e94d34e_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Hjernen kan lure deg syk</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_1954559810444873287cb2e5ed720caf</link>
-      <description>Du er ikke alltid smitta. Dessuten, Riemann enkelt forklart. Og deepfake betyr deep shit</description>
-      <image>https://gfx.nrk.no/0HEss_k1x_c4tFIGplhdQA-qRmj9Bqa9tkaQyxEg0Rpg.jpg</image>
-      <guid>1954559810444873287cb2e5ed720caf</guid>
-      <pubDate>Mon, 30 Nov 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
