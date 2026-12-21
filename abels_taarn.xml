@@ -16,6 +16,24 @@
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3.mp3" type="audio/mpeg" />
     </item>
     <item>
+      <title>Appendix 9 - Artikkelen</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_75961ef36184cc1f46552ccb03909ad3</link>
+      <description>Er rotasjon relativt? Hva skjer med en snurrende vannbøtte i et tomt univers? Grøn og Jemterud får em idé om universets masse.</description>
+      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
+      <guid>75961ef36184cc1f46552ccb03909ad3</guid>
+      <pubDate>Fri, 18 Dec 2026 08:16:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/1f1210f7-a46a-47ab-9b89-b2414bf8ad66_92a7beea-523d-47ef-80c4-aec763e42570_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Generell relativitet - Spurtoppgjøret (9:12)</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_b248d4567f8e1a18375947478c684e68</link>
+      <description>Høsten 1915 er Einstein nesten i mål, men så melder en matematiker seg på. Det blir en vanvittig spurt mot målstreken.</description>
+      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
+      <guid>b248d4567f8e1a18375947478c684e68</guid>
+      <pubDate>Fri, 18 Dec 2026 08:15:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/a78192dd-9c75-4f99-92c8-92290e6fb368_ded076ab-aefd-4746-bb2e-f7ac87725270_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Appendix 8 - Riemanns geometri</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_204a4a2d60e4f3b5a255826b1fb45af4</link>
       <description>Matematikken Einstein trengte for å komme i mål. En fullstendig fryktløs idé fra en fryktelig redd mann. En idé som endra alt.</description>
@@ -168,25 +186,6 @@ Riktig god jul til alle våre lyttere og deltakere!</description>
       <guid>5f86f047ebeb72c2b63727b92b98d5fe</guid>
       <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/65888cc6-81b1-451b-a9f3-b626ad8284fe_87619627-2d26-487e-8fbd-f4279047672b_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Stoler du på roboter?</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_25a516e64c26b219958a2f6564021eeb</link>
-      <description>Ja skremmende mye, i følge ny forskning. Dessuten, urinlukt kan redde deg. Og vi vet nå hva forskere oftest spør KI om</description>
-      <image>https://gfx.nrk.no/zYlQXPAtADQAoLIqmpadAgsP2ybP_MH45mxLSXqYQ-tw.jpg</image>
-      <guid>25a516e64c26b219958a2f6564021eeb</guid>
-      <pubDate>Mon, 14 Dec 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/45a38732-7fb1-4390-8628-3bee02604040_f2620135-f2e1-4108-88af-2c13475322f9_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Kan du tenke deg frisk?</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_b0a0d0f53779ecbe689c12bba8f452fa</link>
-      <description>Tenk at vi må til Gjøvik for å finne tankens fulle potensiale!
-Lurer du på rare saker og ting? Finn svar hos Tårnets ekspertpanel.</description>
-      <image>https://gfx.nrk.no/vc_8CBdxiewfSxCviWNleA-gpsHnjpy6mBVd0-DQfFeA.jpg</image>
-      <guid>b0a0d0f53779ecbe689c12bba8f452fa</guid>
-      <pubDate>Fri, 11 Dec 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0462f102-1cbd-473b-8181-0c07f7a5b22d_005a86a9-ea83-4efb-82fc-5e0527787269_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
