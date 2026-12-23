@@ -25,6 +25,15 @@
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3.mp3" type="audio/mpeg" />
     </item>
     <item>
+      <title>En teori for alt (11:12)</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_e48ec4309093049d1babd69e3ef2dc2b</link>
+      <description>Einstein flykter fra Nazistene og bosetter seg i USA. Der blir han politisk aktiv, og jobber for å finne en teori for alt.</description>
+      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
+      <guid>e48ec4309093049d1babd69e3ef2dc2b</guid>
+      <pubDate>Fri, 18 Dec 2026 08:19:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/18c455ea-0794-4f19-ac09-f12209d1bc3b_a6349184-309b-4822-a52f-e989da8dc5f7_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Solformørkelse, kosmologi og norgesbesøk (10:12)</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_215ece40dd1d7ade40517f8d7a217807</link>
       <description>Teorien bekreftes ved en solformørkelse, og Einstein blir superstjerne. Det første landet han takker ja til å besøke, er Norge.</description>
@@ -176,15 +185,6 @@
       <guid>71d550a2e976e6f15263cd59c93645db</guid>
       <pubDate>Fri, 18 Dec 2026 08:01:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/aa469c41-db68-471b-96ab-d1da8bf9eae2_013d6674-bb70-42bb-8199-e6a652aa2fa2_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>En guide til serien</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_28e8116b86d3da775788b1d6f6ec8500</link>
-      <description>Kort introduksjon og oppskrift til hvordan du kan høre denne serien.</description>
-      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
-      <guid>28e8116b86d3da775788b1d6f6ec8500</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/3fcfa115-2183-4e3a-93a7-6d1187152c83_74a1731e-1585-4d8c-be44-255a6487ea58_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
