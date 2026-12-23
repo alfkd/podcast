@@ -7,6 +7,15 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Vå julegave til deg</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_64f3e5570ef92c03fec7b0d09ec398b8</link>
+      <description>Årets julegave fra Abels tårn til våre lyttere pakkes opp. Hint: klokker som tikker ulikt, og tog som kjører nær lyshastigheten.</description>
+      <image>https://gfx.nrk.no/ZCKCj7v9m0H_YJ2IPloZwgFebnuU2xm86azoawmAFmVw.jpg</image>
+      <guid>64f3e5570ef92c03fec7b0d09ec398b8</guid>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0cacee8d-c9fc-40bd-8a2b-e11742381255_c1da8856-c255-437a-a8e5-4e17824999b4_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Troen på opioider</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_03fa601f26591f929710eb756f14cfd5</link>
       <description>Ny norsk forskning viser at vi opioider ikke hjelper mot indre smerte. Men vi tror det gjør det, og tar mer.</description>
@@ -176,16 +185,6 @@
       <guid>28e8116b86d3da775788b1d6f6ec8500</guid>
       <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/3fcfa115-2183-4e3a-93a7-6d1187152c83_74a1731e-1585-4d8c-be44-255a6487ea58_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Jul på jul på Tøyen</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_e6b98fd223a6b0d6df088d542f35ca7c</link>
-      <description>Bli med på ekte julemirakler når Tårnet feirer jul på TO ulike steder på Tøyen!
-Riktig god jul til alle våre lyttere og deltakere!</description>
-      <image>https://gfx.nrk.no/p6I07ZTPN5eX3KUOQaPz4wc-ZXWgjgsQF1c6GojLDPWw.jpg</image>
-      <guid>e6b98fd223a6b0d6df088d542f35ca7c</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/6e1cb294-6f95-41c2-8503-448aea776a8c_fce83aa5-7e24-42d7-8bad-74bdca74ad09_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
