@@ -7,6 +7,15 @@
     <image>https://gfx.nrk.no/GD0qzpMihVfGmfyv0CH8qA1sReZH8UJSHeRmsYNQodAQ.jpg</image>
     <language>no</language>
     <item>
+      <title>Elleve år seinere (12:12)</title>
+      <link>https://radio.nrk.no/podkast/abels_taarn/l_3668efa87805cd613e1b0c812958e46e</link>
+      <description>Det har gått elleve år siden den opprinnelige reisen. Hva har skjedd i Einsteins univers i åra som har gått?</description>
+      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
+      <guid>3668efa87805cd613e1b0c812958e46e</guid>
+      <pubDate>Sun, 27 Dec 2026 18:52:00 GMT</pubDate>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/32ab9ae5-7892-4f5b-b684-ca19f1d8ad32_97e4166f-69b3-48fa-a78f-5214dd8dc96c_ID192MP3.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Vår julegave til deg</title>
       <link>https://radio.nrk.no/podkast/abels_taarn/l_64f3e5570ef92c03fec7b0d09ec398b8</link>
       <description>Årets julegave fra Abels tårn til våre lyttere pakkes opp. Hint: klokker som tikker ulikt, og tog som kjører nær lyshastigheten.</description>
@@ -176,15 +185,6 @@
       <guid>8fca26024ff4790a558ba65dc17e0444</guid>
       <pubDate>Fri, 18 Dec 2026 08:03:00 GMT</pubDate>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/b5f5ad97-cf42-434a-b6c3-74cc313d92bc_6d0f64d2-c70b-4c10-afdb-f3502e4dc870_ID192MP3.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Appendix 1 - Gud og Kant</title>
-      <link>https://radio.nrk.no/podkast/abels_taarn/l_3d8c4be55769785bbf02b596078f8189</link>
-      <description>Om Einsteins religiøse vekkelse, ateisme og vitenskapelige oppvåkning. Og hva han lærte av Immanuel Kant - 13 år gammel.</description>
-      <image>https://gfx.nrk.no/uYt-0U1QK_lslDNhta5M5Ag-CMY50qd1rV2oVdOmUwoA.jpg</image>
-      <guid>3d8c4be55769785bbf02b596078f8189</guid>
-      <pubDate>Fri, 18 Dec 2026 08:02:00 GMT</pubDate>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/9c1a3925-c711-48e0-b3a2-0915b30e128b_fef7e85d-4dcd-4831-99b1-b06d3fe2d44f_ID192MP3.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
